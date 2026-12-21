@@ -4,11 +4,27 @@
 
 Roles: Leader, Software Developer, Teacher, Mentor, Advisor, Consultant, Data Scientist, Data Analyst, Data Engineer, AI Engineer, Business Analyst.
 
-Skills: Python, SQL, R and R Shiny, Power BI, SSIS, SSMS, Azure, pandas, Polars, machine learning (XGBoost, LightGBM, random forests), deep learning, reinforcement learning, time series forecasting, NLP and LLM fine-tuning, retrieval-augmented generation (RAG), AI agents and multi-agent orchestration (Claude, ChatGPT, Copilot), data governance, ETL, dashboards, JavaScript, HTML, C#, C++, Git. Works in 13 programming languages.
+Skills: Python, SQL, R and R Shiny, Power BI, SSIS, SSMS, PostgreSQL, Azure, pandas, Polars, machine learning (XGBoost, LightGBM, random forests), deep learning, reinforcement learning, time series forecasting, NLP and LLM fine-tuning, retrieval-augmented generation (RAG), AI agents and multi-agent orchestration (Claude, ChatGPT, Copilot), data governance, ETL, dashboards, JavaScript, HTML, C#, C++, Git. Works in 13 programming languages.
 
 Also: public speaking coach, programming instructor and AI trainer (trained 60 people at an electric co-op). Data science degree from Oregon Institute of Technology. Based in Colorado, US. Member of Statistics Without Borders, NoCo Cybersecurity and Fort Collins AI Group.
 
 Contact: use the LinkedIn profile or the email link on the home page.
+
+
+---
+
+## GitHub Foundations (GH-900): the hardest 900-level exam I've taken
+
+URL: https://datachart.github.io/caleb.me/blog/github-foundations-certification.html  
+Published: 2026-12-21  
+Topic: Certifications
+
+I'm happy to share that I've obtained a new certification: Microsoft Certified: GitHub Foundations from Microsoft!
+
+This was a pretty intense 1 hour exam on all of GitHub's product offerings. This is the hardest of the Microsoft 900 level certifications that I completed so far. The degree of difficulty is caused because there is a wide range of different things you can choose to study in association with GitHub and the questions on the exam don't reflect the kind of work that most of us are doing day-to-day. I would be hesitant to recommend this certification for others in my position, because you will get more out of using the time by just using GitHub in practical applications. This certification truly felt more like a sales pitch for GitHub than a practical knowledge, enhancing experience.
+- Study time: 4 hours
+- Exam time: 1 hour
+- Exam difficulty: 8/10
 
 
 ---

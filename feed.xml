@@ -6,7 +6,15 @@
     <atom:link href="https://datachart.github.io/caleb.me/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Caleb Hart is a data scientist and data engineer who builds AI, machine learning, RAG and business intelligence solutions in Python, SQL and Power BI, and teaches people how to use AI well.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 10 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>GitHub Foundations (GH-900): the hardest 900-level exam I've taken</title>
+      <link>https://datachart.github.io/caleb.me/blog/github-foundations-certification.html</link>
+      <guid isPermaLink="true">https://datachart.github.io/caleb.me/blog/github-foundations-certification.html</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Certifications</category>
+      <description>I'm happy to share that I've obtained a new certification: Microsoft Certified: GitHub Foundations from Microsoft!</description>
+    </item>
     <item>
       <title>A month of letting three AI agents run a research desk</title>
       <link>https://datachart.github.io/caleb.me/blog/atlas-research-desk-month-of-agents.html</link>
