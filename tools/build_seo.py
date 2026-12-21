@@ -52,7 +52,7 @@ SUMMARY = (
 KEYWORDS = [
     "Caleb Hart", "data scientist", "data analyst", "data engineer", "AI engineer",
     "business analyst", "software developer", "AI consultant", "AI advisor", "mentor", "BI analyst", "BI developer", "machine learning engineer",
-    "applied AI", "Python developer", "SQL", "Power BI", "SSIS", "SSMS", "Azure",
+    "applied AI", "Python developer", "SQL", "Power BI", "SSIS", "SSMS", "PostgreSQL", "Azure",
     "pandas", "Polars", "R", "R Shiny", "machine learning", "deep learning",
     "reinforcement learning", "time series forecasting", "XGBoost", "LightGBM", "NLP",
     "large language models", "LLM fine-tuning", "RAG", "retrieval augmented generation",
@@ -67,7 +67,7 @@ KNOWS_ABOUT = [
     "Retrieval-augmented generation", "AI agents", "Agent orchestration", "Business intelligence",
     "Data engineering", "ETL", "Data governance", "Data visualization", "Statistics",
     "Python", "SQL", "R", "R Shiny", "JavaScript", "HTML", "C#", "C++", "Git",
-    "pandas", "Polars", "XGBoost", "LightGBM", "Power BI", "SSIS", "SSMS",
+    "pandas", "Polars", "XGBoost", "LightGBM", "Power BI", "SSIS", "SSMS", "PostgreSQL",
     "Microsoft Azure", "ArcGIS", "Claude", "ChatGPT", "Microsoft Copilot",
     "Project management", "Public speaking", "Teaching",
 ]
@@ -389,7 +389,7 @@ def profile_text() -> str:
         "",
         "Roles: " + ", ".join(JOB_TITLES) + ".",
         "",
-        "Skills: Python, SQL, R and R Shiny, Power BI, SSIS, SSMS, Azure, pandas, Polars, "
+        "Skills: Python, SQL, R and R Shiny, Power BI, SSIS, SSMS, PostgreSQL, Azure, pandas, Polars, "
         "machine learning (XGBoost, LightGBM, random forests), deep learning, reinforcement learning, "
         "time series forecasting, NLP and LLM fine-tuning, retrieval-augmented generation (RAG), "
         "AI agents and multi-agent orchestration (Claude, ChatGPT, Copilot), data governance, ETL, "

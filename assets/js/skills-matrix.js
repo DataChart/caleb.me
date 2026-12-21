@@ -32,6 +32,7 @@ const DATA = {
     { name: "Data engineering", column: "left", skills: [
       { name: "Power BI",        level: 5, projects: 38 },
       { name: "SSMS",            level: 5, projects: 38 },
+      { name: "PostgreSQL",      level: 4, projects: 38 },
       { name: "Pandas",          level: 4, projects: 21 },
       { name: "SSIS",            level: 3, projects: 12 },
       { name: "API integration", level: 3, projects: 4 },
@@ -70,6 +71,8 @@ const DATA = {
   // `credentialId` and `url` are optional.
   // `issued` and `expires` are display text such as "Nov 2026". Newest first.
   certifications: [
+    { name: "Microsoft Certified: GitHub Foundations (GH-900)", issuer: "Microsoft", issued: "Dec 2026",
+      url: "blog/github-foundations-certification.html", skills: ["Git"] },
     { name: "Microsoft Certified: Azure AI Fundamentals (AI-900)", issuer: "Microsoft", issued: "Nov 2026",
       skills: ["Azure", "Machine learning"] },
     { name: "Microsoft Certified: Azure Fundamentals (AZ-900)", issuer: "Microsoft", issued: "Oct 2026",

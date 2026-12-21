@@ -4,7 +4,7 @@
 
 Roles: Leader, Software Developer, Teacher, Mentor, Advisor, Consultant, Data Scientist, Data Analyst, Data Engineer, AI Engineer, Business Analyst.
 
-Skills: Python, SQL, R and R Shiny, Power BI, SSIS, SSMS, Azure, pandas, Polars, machine learning (XGBoost, LightGBM, random forests), deep learning, reinforcement learning, time series forecasting, NLP and LLM fine-tuning, retrieval-augmented generation (RAG), AI agents and multi-agent orchestration (Claude, ChatGPT, Copilot), data governance, ETL, dashboards, JavaScript, HTML, C#, C++, Git. Works in 13 programming languages.
+Skills: Python, SQL, R and R Shiny, Power BI, SSIS, SSMS, PostgreSQL, Azure, pandas, Polars, machine learning (XGBoost, LightGBM, random forests), deep learning, reinforcement learning, time series forecasting, NLP and LLM fine-tuning, retrieval-augmented generation (RAG), AI agents and multi-agent orchestration (Claude, ChatGPT, Copilot), data governance, ETL, dashboards, JavaScript, HTML, C#, C++, Git. Works in 13 programming languages.
 
 Also: public speaking coach, programming instructor and AI trainer (trained 60 people at an electric co-op). Data science degree from Oregon Institute of Technology. Based in Colorado, US. Member of Statistics Without Borders, NoCo Cybersecurity and Fort Collins AI Group.
 
@@ -33,6 +33,7 @@ Contact: use the LinkedIn profile or the email link on the home page.
 
 ## Blog posts and case studies
 
+- [GitHub Foundations (GH-900): the hardest 900-level exam I've taken](https://datachart.github.io/caleb.me/blog/github-foundations-certification.html): I'm happy to share that I've obtained a new certification: Microsoft Certified: GitHub Foundations from Microsoft!
 - [A month of letting three AI agents run a research desk](https://datachart.github.io/caleb.me/blog/atlas-research-desk-month-of-agents.html): From October 11 to November 7, three Claude agents researched, fact-checked and published 68 posts on frontier AI. What worked, what broke, and what I'd change.
 - [Can open-source forecasting models predict my own portfolio?](https://datachart.github.io/caleb.me/blog/forecasting-my-holdings-with-foundation-models.html): I'm pointing five open-weight time-series foundation models at the 31 stocks I own and backtesting them against the hardest baseline in finance: assuming the price stays flat.
 - [Turning my old mining rig into a local LLM server](https://datachart.github.io/caleb.me/blog/mining-rig-local-llm-server.html): How I'm turning a retired four-GPU mining rig into a fully local, Claude Code style coding agent: the hardware, the software map, and why each piece is there.
